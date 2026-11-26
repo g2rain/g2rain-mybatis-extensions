@@ -6,7 +6,7 @@
 
 ## [Unreleased]
 
-- **Added**:
+- **Added**: 分页支持达梦（DM）数据库，按 JDBC URL 中的 `:dm:` 识别，生成 `LIMIT ? OFFSET ?`。
 - **Changed**:
 - **Fixed**:
 

@@ -20,7 +20,7 @@ project:
     - name: g2rain-mybatis-extension
       role: 可组合 MyBatis 插件处理器与 SQL 解析缓存基础层
     - name: g2rain-mybatis-pagination
-      role: 分页上下文、SQL 改写、计数查询及 MySQL/PostgreSQL 方言
+      role: 分页上下文、SQL 改写、计数查询及 MySQL/PostgreSQL/达梦方言
     - name: g2rain-starter-mybatis-pagination
       role: Spring Boot 分页自动配置
   dependencies:

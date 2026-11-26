@@ -6,7 +6,7 @@
 2. `PaginationQueryProcessor` 检测到作用域且未进入 `PagingEscape`。
 3. 需要总数时，从原查询生成 count SQL 并执行。
 4. 合并经过安全过滤的排序字段。
-5. 根据 JDBC URL 识别数据库，使用 MySQL 或 PostgreSQL 方言生成分页 SQL 和参数。
+5. 根据 JDBC URL 识别数据库，使用 MySQL、PostgreSQL 或达梦方言生成分页 SQL 和参数。
 6. 查询结果写入当前 `Page`，处理完成后清理作用域引用。
 
 ## SQL 解析缓存
