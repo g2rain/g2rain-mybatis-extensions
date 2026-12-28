@@ -12,4 +12,4 @@
     <- 查询结果写入 PageContext
 ```
 
-SQL 解析由 JSqlParser 完成，解析结果可通过 Caffeine 和 Kryo 序列化缓存，避免共享可变 AST。分页当前内置 MySQL 与 PostgreSQL 方言。
+SQL 解析由 JSqlParser 完成，解析结果可通过 Caffeine 和 Kryo 序列化缓存，避免共享可变 AST。分页当前内置 MySQL、PostgreSQL 与达梦方言。

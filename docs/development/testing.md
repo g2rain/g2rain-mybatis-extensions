@@ -9,7 +9,7 @@
 - 处理器顺序、短路、异常和清理逻辑。
 - SQL 解析缓存的命中、复制、失败恢复和并发行为。
 - 分页 count、排序合并、参数映射、空结果及禁用 count。
-- MySQL 与 PostgreSQL 方言输出。
+- MySQL、PostgreSQL 与达梦方言输出。
 - Starter 的条件装配、用户 Bean 覆盖和配置绑定。
 - 真实 MyBatis + 数据库的集成路径。
 

@@ -1,5 +1,6 @@
 package com.g2rain.mybatis.pagination;
 
+import com.g2rain.mybatis.pagination.dialects.DmDialect;
 import com.g2rain.mybatis.pagination.dialects.MySqlDialect;
 import com.g2rain.mybatis.pagination.dialects.PostgresSqlDialect;
 import lombok.Getter;
@@ -19,7 +20,7 @@ import java.util.regex.Pattern;
 /**
  * 数据库类型枚举。
  * <p>
- * 提供 MySQL、PostgreSQL 以及 UNKNOWN 类型，并关联对应的 {@link Dialect} 实现。
+ * 提供 MySQL、PostgreSQL、达梦（DM）以及 UNKNOWN 类型，并关联对应的 {@link Dialect} 实现。
  * 主要用于根据 {@link MappedStatement} 中的数据源自动识别数据库类型并生成对应分页 SQL。
  * <p>
  * 缓存策略：
@@ -49,6 +50,8 @@ public enum DatabaseType {
      * PostgreSQL 数据库类型
      */
     POSTGRES_SQL("postgresSql", ":postgresql:", PostgresSqlDialect::new, "postgresSql 数据库"),
+
+    DM("dm", ":dm:", DmDialect::new, "达梦数据库"),
 
     /**
      * 未知数据库类型
